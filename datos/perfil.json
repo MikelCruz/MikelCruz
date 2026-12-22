@@ -1,0 +1,29 @@
+{
+  "lema": "Fullstack developer · web & React Native",
+  "ubicacion": "San Sebastián · abierto a nuevos proyectos",
+  "hitos": [
+    [
+      "now",
+      "fullstack developer · web y React Native"
+    ],
+    [
+      "2024",
+      "e-commerce y clones desplegados en Vercel"
+    ],
+    [
+      "2023",
+      "app de MMA para iOS: cliente y servidor"
+    ],
+    [
+      "2022",
+      "init: primer commit en GitHub"
+    ]
+  ],
+  "destacados": [
+    "2324_clothing_ecommerce",
+    "2324-pocimas-rebeldes-mikel-cruz-REMAKE",
+    "BeenToList",
+    "Portfolio"
+  ],
+  "enlaces": {}
+}

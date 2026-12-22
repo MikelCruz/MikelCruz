@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="206" viewBox="0 0 900 206" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+<style>
+  .c{opacity:0;animation:entra .5s ease forwards}
+  @keyframes entra{from{opacity:0;transform:translateX(-12px)}to{opacity:1;transform:none}}
+  .rama{stroke-dasharray:206;stroke-dashoffset:206;animation:dibuja 1.8s linear .2s forwards}
+  @keyframes dibuja{to{stroke-dashoffset:0}}</style>
+<rect x="0.5" y="0.5" width="899" height="205" rx="12" fill="#ffffff" stroke="#d1d9e0"/>
+<rect x="24" y="27" width="9" height="9" rx="2" fill="#0284c7"/>
+<text x="42" y="36" font-size="15" font-weight="700" fill="#1f2328">about</text>
+<text x="97" y="36" font-size="13" fill="#59636e">git log --graph --oneline</text>
+<line class="rama" x1="40" y1="70" x2="40" y2="172" stroke="#0284c7" stroke-width="2.5"/><g class="c" style="animation-delay:0.3s">
+<circle cx="40" cy="70" r="6" fill="#ffffff" stroke="#0284c7" stroke-width="2.5"/>
+<text x="62" y="75" font-size="13" fill="#0284c7">34c691f</text>
+<text x="132" y="75" font-size="14" fill="#1f2328"><tspan fill="#0284c7">(HEAD → main) </tspan>fullstack developer · web y React Native</text>
+<text x="872" y="75" font-size="12" text-anchor="end" fill="#59636e">now</text></g><g class="c" style="animation-delay:0.6s">
+<circle cx="40" cy="104" r="6" fill="#ffffff" stroke="#0284c7" stroke-width="2.5"/>
+<text x="62" y="109" font-size="13" fill="#0284c7">47e9b90</text>
+<text x="132" y="109" font-size="14" fill="#1f2328">e-commerce y clones desplegados en Vercel</text>
+<text x="872" y="109" font-size="12" text-anchor="end" fill="#59636e">2024</text></g><g class="c" style="animation-delay:1s">
+<circle cx="40" cy="138" r="6" fill="#ffffff" stroke="#0284c7" stroke-width="2.5"/>
+<text x="62" y="143" font-size="13" fill="#0284c7">ac13d06</text>
+<text x="132" y="143" font-size="14" fill="#1f2328">app de MMA para iOS: cliente y servidor</text>
+<text x="872" y="143" font-size="12" text-anchor="end" fill="#59636e">2023</text></g><g class="c" style="animation-delay:1.3s">
+<circle cx="40" cy="172" r="6" fill="#ffffff" stroke="#0284c7" stroke-width="2.5"/>
+<text x="62" y="177" font-size="13" fill="#0284c7">779a0ea</text>
+<text x="132" y="177" font-size="14" fill="#1f2328">init: primer commit en GitHub</text>
+<text x="872" y="177" font-size="12" text-anchor="end" fill="#59636e">2022</text></g>
+</svg>
