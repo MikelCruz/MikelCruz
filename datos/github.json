@@ -1,18 +1,18 @@
 {
  "generado": "2026-12-31",
- "repos": 18,
+ "repos": 19,
  "estrellas": 0,
- "contribuciones": 1199,
+ "contribuciones": 1295,
  "mejor": 11,
- "actual": 2,
+ "actual": 3,
  "lenguajes": [
   [
    "TypeScript",
-   164422
+   649345
   ],
   [
    "JavaScript",
-   139939
+   234650
   ],
   [
    "CSS",
@@ -23,16 +23,16 @@
    7174
   ],
   [
+   "HTML",
+   5117
+  ],
+  [
    "Objective-C",
    4626
   ],
   [
    "Ruby",
    4550
-  ],
-  [
-   "HTML",
-   3426
   ],
   [
    "Kotlin",
@@ -1510,18 +1510,25 @@
   },
   {
    "fecha": "2026-12-29",
-   "nivel": 1
+   "nivel": 2
   },
   {
    "fecha": "2026-12-30",
-   "nivel": 1
+   "nivel": 3
   },
   {
    "fecha": "2026-12-31",
-   "nivel": 0
+   "nivel": 2
   }
  ],
  "listaRepos": [
+  {
+   "nombre": "pagecrew",
+   "descripcion": null,
+   "lenguaje": "TypeScript",
+   "web": null,
+   "url": "https://github.com/MikelCruz/pagecrew"
+  },
   {
    "nombre": "BeenToList",
    "descripcion": "This repository is for a technical test for Akting. The test consists of creating a \"Been to\" list. More information can be found in the README.",

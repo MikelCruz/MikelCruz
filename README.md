@@ -29,10 +29,10 @@
 </picture>
 
 <p align="center">
+  <a href="https://github.com/MikelCruz/pagecrew">pagecrew</a> ·
   <a href="https://github.com/MikelCruz/2324_clothing_ecommerce">clothing_ecommerce</a> ·
   <a href="https://github.com/MikelCruz/2324-pocimas-rebeldes-mikel-cruz-REMAKE">pocimas-rebeldes</a> ·
-  <a href="https://github.com/MikelCruz/BeenToList">BeenToList</a> ·
-  <a href="https://github.com/MikelCruz/Portfolio">Portfolio</a>
+  <a href="https://github.com/MikelCruz/BeenToList">BeenToList</a>
 </p>
 
 <p align="center">
