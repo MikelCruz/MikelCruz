@@ -1,14 +1,14 @@
 {
- "generado": "2026-12-31",
+ "generado": "2027-01-01",
  "repos": 19,
  "estrellas": 0,
- "contribuciones": 1295,
+ "contribuciones": 1297,
  "mejor": 11,
  "actual": 3,
  "lenguajes": [
   [
    "TypeScript",
-   649345
+   649826
   ],
   [
    "JavaScript",
@@ -1519,14 +1519,18 @@
   {
    "fecha": "2026-12-31",
    "nivel": 2
+  },
+  {
+   "fecha": "2027-01-01",
+   "nivel": 0
   }
  ],
  "listaRepos": [
   {
    "nombre": "pagecrew",
-   "descripcion": null,
+   "descripcion": "See your coding agents as live cursors on your localhost. A Vite plugin for React.",
    "lenguaje": "TypeScript",
-   "web": null,
+   "web": "https://www.npmjs.com/package/pagecrew",
    "url": "https://github.com/MikelCruz/pagecrew"
   },
   {
